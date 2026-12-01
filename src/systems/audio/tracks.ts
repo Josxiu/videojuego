@@ -310,6 +310,21 @@ export const TRACKS = {
       L('pad', 0.18, 2, TRAIN_CHORDS.map((c) => `${c}~6 . . . . .`).join(' ')),
     ],
   },
+  celeste: {
+    bpm: 80,
+    spb: 3,
+    steps: 48,
+    layers: [
+      D('clack', 0.3, 0, 'X . . . x x'),
+      L('tiple', 0.3, 0, strum('. . C C . C').replaceAll('E4', 'G4')),
+      L('bass', 0.38, 0, TRAIN_BASS),
+      L('marimba', 0.24, 1, TRAIN_MELODY.replaceAll('4', '5')),
+      D('guacharaca', 0.14, 1, '. x x . x x'),
+      D('cununo', 0.22, 1, 'x . o x o .'),
+      L('gaita', 0.26, 2, TRAIN_MELODY),
+      L('accordion', 0.16, 2, strum('C . . . . .')),
+    ],
+  },
 } satisfies Record<string, Track>;
 
 export type TrackId = keyof typeof TRACKS;

@@ -57,6 +57,51 @@ export const celeste = {
     base: 'Celeste se baja última.',
     secret: 'Celeste se baja y marca un número que se sabe de memoria.',
   },
+  // ----- Propios de este sueño -----
+  hintJump: 'Toca para saltar · mantén para saltar más alto',
+  towns: [
+    'Barrancabermeja',
+    'Yondó',
+    'Puerto Wilches',
+    'Aguachica',
+    'Gamarra',
+    'El Banco',
+    'Mompox',
+    'Plato',
+    'Fundación',
+    'Ciénaga',
+    'Bogotá',
+  ],
+  tin: 'Lata: {n} de 11',
+  missed: ['Se fue el tren.', 'Otro más.', 'Siempre hay otro.'],
+  people: [
+    { name: 'Tigre', line: 'Guau.' },
+    { name: 'Yesenia', line: '¿Y la manilla, Celeste?' },
+    { name: 'Profe Marlene', line: 'Lea más despacio, mija. Nadie la está correteando.' },
+    { name: 'Ma', line: '¿Ya llegaste?' },
+  ],
+  helpers: {
+    reme: '¡Ahí no, sumercé! Lo oí crujir.',
+    samu: '¡La agarré! ¿Cierto que sí?',
+    marisol: 'Un tramo más. Lo calculé.',
+    jairo: 'Mirá, vé: agarrate de mí.',
+    chepe: '¡Esa no se cae, mano!',
+    efrain: 'Remando se llega, niña.',
+  },
+  act2Lines: [
+    ['celeste', '¿Por qué los trenes van tan despacio?'],
+    ['celeste', 'Los que se mueven son los andenes. Y en los andenes hay gente.'],
+  ] as Line[],
+  act3Lines: [
+    ['celeste', 'El Lucero. Con todos adentro.'],
+    ['celeste', 'Regla de la casa: siempre el siguiente.'],
+  ] as Line[],
+  offHint: [['mecha', 'Bájese, mija. Este no es el suyo: el suyo es el andén.']] as Line[],
+  land: [
+    ['celeste', 'Me bajé.'],
+    ['celeste', 'Y no pasa nada. El piso aguanta.'],
+  ] as Line[],
+  againLine: 'El andén vuelve a pasar.',
 };
 
 export const _celesteCheck: DreamTexts = celeste;
