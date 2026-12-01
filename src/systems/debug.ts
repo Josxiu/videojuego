@@ -3,7 +3,9 @@
  * ?scene=DreamReme&skip&act=2&madrugada&auto
  * - scene: escena de arranque · skip: sin tarjeta ni diálogo de entrada
  * - act: acto inicial · madrugada: variante difícil · auto: el sueño se juega solo (pruebas)
- * - all: marca todos los sueños como hechos (para probar el tren y los finales)
+ * - all: marca hechos los seis sueños de pasajeros (para probar el tren y los finales)
+ * - abeldone · choice=bajar|solo|quedarse · tickets=N · secrets=N: fijan el estado
+ *   de la partida para probar la elección y los cuatro finales
  */
 const params =
   typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();

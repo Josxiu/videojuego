@@ -36,11 +36,11 @@ export class Libreta extends Phaser.Scene {
         txt(20, '#ffd23f', FONT.display, { fontStyle: '800' }),
       )
       .setOrigin(0.5);
-    const prev = new Button(this, 50, H / 2, '‹', () => this.turn(-1), { w: 50, h: 70, size: 34 });
-    const next = new Button(this, W - 50, H / 2, '›', () => this.turn(1), {
-      w: 50,
+    const prev = new Button(this, 20, H / 2, '‹', () => this.turn(-1), { w: 34, h: 70, size: 30 });
+    const next = new Button(this, W - 20, H / 2, '›', () => this.turn(1), {
+      w: 34,
       h: 70,
-      size: 34,
+      size: 30,
     });
     const back = new Button(this, W - 90, 24, T.ui.back, () => wipeTo(this, this.back), {
       w: 140,

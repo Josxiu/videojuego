@@ -28,7 +28,7 @@ export default tseslint.config(
     // Scripts de herramientas: corren en Node y manejan páginas del navegador.
     files: ['tools/**/*.mjs'],
     languageOptions: {
-      globals: { process: 'readonly', console: 'readonly', window: 'readonly' },
+      globals: { process: 'readonly', console: 'readonly', window: 'readonly', localStorage: 'readonly' },
     },
     rules: { 'no-console': 'off', '@typescript-eslint/no-unused-vars': 'off' },
   },

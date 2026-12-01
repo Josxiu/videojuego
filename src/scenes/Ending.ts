@@ -109,7 +109,7 @@ export class Ending extends Phaser.Scene {
     // pasajeros bajando
     for (const id of PASSENGERS) {
       const p = Save.dream(id);
-      const spr = this.add.sprite(330, 440, `riso-${id}`, 8).setOrigin(0.5, 1).setAlpha(0);
+      const spr = this.add.sprite(330, 405, `riso-${id}`, 8).setOrigin(0.5, 1).setAlpha(0);
       this.layer.add(spr);
       this.tweens.add({ targets: spr, alpha: 1, duration: 300 });
       spr.play(`walk-${id}`);
@@ -123,8 +123,8 @@ export class Ending extends Phaser.Scene {
       await this.show(T.endings.cada_quien.celeste);
       await this.show(T.endings.cada_quien.close);
     } else {
-      const abel = this.add.sprite(330, 440, 'riso-abel', 8).setOrigin(0.5, 1);
-      const cel = this.add.sprite(280, 440, 'celeste-riso', 8).setOrigin(0.5, 1);
+      const abel = this.add.sprite(330, 405, 'riso-abel', 8).setOrigin(0.5, 1);
+      const cel = this.add.sprite(280, 405, 'celeste-riso', 8).setOrigin(0.5, 1);
       this.layer.add([abel, cel]);
       await this.show(T.endings.anden_lleno.abel);
       if (abelSecret) await this.show(T.endings.anden_lleno.abelSecret);

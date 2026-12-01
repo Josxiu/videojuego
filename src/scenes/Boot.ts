@@ -19,7 +19,24 @@ export class Boot extends Phaser.Scene {
     if (debug.flag('all')) {
       for (const d of DREAMS) Save.data.dreams[d].done = d !== 'celeste' && d !== 'abel';
       Save.data.started = true;
+      for (const k of ['firstVisit', 'abelReveal', 'mechaConfession', 'efrainTicket', 'abelCab'])
+        Save.markSeen(k);
     }
+    if (debug.flag('abeldone')) Save.data.dreams.abel.done = true;
+    const choice = debug.str('choice');
+    if (choice === 'bajar' || choice === 'solo' || choice === 'quedarse')
+      Save.data.abelChoice = choice;
+    const nt = debug.num('tickets', -1);
+    if (nt >= 0)
+      DREAMS.forEach(
+        (d, i) =>
+          (Save.data.dreams[d].tickets = [0, 1, 2, 3, 4].slice(
+            0,
+            Math.max(0, Math.min(5, nt - i * 5)),
+          )),
+      );
+    const ns = debug.num('secrets', -1);
+    if (ns >= 0) DREAMS.forEach((d, i) => (Save.data.dreams[d].secret = i < ns));
     Audio.muted = Save.data.muted;
     const dots = this.add
       .text(W / 2, H / 2, '· · ·', { fontFamily: 'monospace', fontSize: '22px', color: '#ff5fa2' })

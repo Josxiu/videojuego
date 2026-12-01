@@ -1,120 +1,97 @@
-# 🌙 Duermevela
+# 🚂 Trasnocho
 
-*Los sueños de este edificio no son todos tuyos.*
+*El último tren de la noche.*
 
-Iris, la del 3, lleva once días durmiendo con audífonos para no oír a sus vecinos. La
-noche que se le acaba la batería oye el edificio Girasol entero respirando —cuarenta
-personas dormidas, cuarenta sueños subiendo por el tiro de luz— y se duerme con todos
-encima.
+Es la última corrida del Lucero, el tren nocturno de pasajeros entre Bogotá y Santa
+Marta. A las 2:47 de la madrugada, dentro del túnel de La Sierpe, el reloj se detiene:
+el maquinista no quiere que el viaje termine, porque esta vez no hay vuelta y tendría
+que bajarse en la ciudad donde vive la hija que no le habla.
 
-Despierta en **El Entresueño**, el tiro de luz visto desde adentro. Se le pegaron tres
-sueños que no son suyos, y su cuerpo no la deja volver mientras los cargue. **Morfeo**,
-gato de administración de sueños del turno nocturno, se lo explica sin demasiada
-paciencia: entra, devuelve lo que te llevaste, sal.
+La única persona despierta es **Celeste**, revisora por una noche, diecinueve años y
+once pueblos en una lata de galletas. Con la ponchadora y **Mecha**, la farola del
+furgón que habla y esconde algo, entra al sueño de cada pasajero picándole el tiquete.
+Cada sueño está dibujado con lo que su dueño tiene a la mano, y su mecánica es lo que
+le pasa.
 
-Cada puerta es la mente de un vecino, **dibujada con lo que ese vecino tiene a la
-mano**. Y dentro de un sueño ajeno, la rara eres tú.
+Juego nuevo, hecho siguiendo el brief del plan maestro. No continúa *Duermevela*: la
+historia, los personajes, las técnicas y las mecánicas son otras.
 
 ## Los sueños
 
-Cada sueño tiene su propia técnica: los escenarios se pintan con pinceles
-procedurales y los personajes se re-dibujan en ese estilo (es la misma Iris, vista por
-otra persona).
+| # | Sueño | De quién | Técnica | Mecánica (y su ruptura) |
+|---|---|---|---|---|
+| 1 | **La Finca de los Puntos** | Doña Reme, 79, se está quedando ciega | Puntillismo | Buscar con una lupa; al final, buscar por el oído |
+| 2 | **La Maleta de Plastilina** | Samu, 9, va a conocer a su papá | Plastilina en stop motion | Empacar poliominós; al final, abrir los broches |
+| 3 | **Planos para un Puente** | Marisol, ingeniera, teme a una grieta | Cianotipia | Trazar el camino de una canica; al final, un puente de borradores |
+| 4 | **Salsa en la Sexta** | Jairo, sonero sin laringe | Neón de salsoteca | Columpiarse sin tocar el piso; al final, tocarlo |
+| 5 | **La Chiva de la Suerte** | Chepe, se jugó la matrícula de su hija | Pintura de chiva | Pinball; al final, dejar caer la bola |
+| 6 | **El Río de Plata** | Don Efraín, filigranero con alzhéimer | Filigrana de plata | Bajar el río; al final, remar contra la corriente |
+| 7 | **La Maqueta** | Abel, el maquinista | 3D (three.js) | Cambiar agujas para que el tren nunca pare; al final, frenar |
+| 8 | **Andén al Amanecer** | Celeste | Óleo empastado | Saltar siempre al siguiente tren; al final, bajarse |
 
-| Sueño | De quién | Técnica | Mecánica |
-|---|---|---|---|
-| 🏫 **El Examen Infinito** | **Don Élmer**, el conserje, que dejó la escuela en tercero | **Gis sobre pizarrón** | Auto-runner. El **borrador** (lo único que no es de gis) persigue y borra el mundo: tropezar o contestar mal lo acerca, acertar lo aleja. El pasillo pregunta sobre su vida (saltas para la respuesta de arriba, corres por la de abajo). Huecos borrados y la **escalera de 112 escalones** del edificio. Al final, Élmer niño escribe su nombre en el pizarrón. |
-| 📦 **La Caída Sin Fin** | **Nadia**, del 5º, siete meses sin desempacar | **Papel recortado y cartón** | Caída libre en dos ejes (arriba planeas, abajo en picada). *Quien no desempaca, no aterriza*: la caída no tiene fondo hasta abrir seis cajas. Cada caja cambia el cielo por otro papel de su mudanza (clasificados, cartón, papel de regalo, papel de china, las cartas de su mamá, el plano del depa nuevo). Aterrizaje como libro desplegable. |
-| 🌿 **El Patio de Atrás** | **Doña Chuy**, del 4B, 81 años | **Acuarela sobre boceto a lápiz** | El patio de su infancia se le está despintando. Iris carga su bote de leche agujereado: **donde gotea, vuelve el color**. Hay que llenar el bote en la pila, planear la ruta (se vacía caminando) y regar las macetas de cada etapa de su vida para recuperar sus recuerdos, con cambio de luz del día. |
-| 🖍️ **La Persecución** | **Tomás**, del 2A, siete años | **Crayola** | Sigilo. La Sombra acecha, avisa y embiste; no entra en la luz de las lamparitas (algunas parpadean). Aprende los escondites donde te vio, y cada vez que te atrapa Tomás redibuja su casa. Al final no se gana huyendo: hay que darse la vuelta y **sentarse para hacerse pequeña**. La Sombra tiene la silueta de Iris. |
-| 🎵 **La Canción del Edificio** | **Iris**: el sueño que dejó abandonado | Pixel art y luz de amanecer | Ritmo de un botón. Los sonidos de cada vecino (escoba, cajas, goteo, tres golpes en el techo) salen de su ventana —pintada con la técnica de su sueño— y viajan hasta la grabadora de Iris. Cada sección suma un instrumento; al final Iris tararea y el edificio florece como un girasol. |
+El tren (hub), el menú, la intro y el final están en **risografía**. Ninguna técnica
+repite las de *Duermevela* ni las prohibidas por el brief.
 
-Coleccionables: **luciérnagas**, restos de sueños que nadie reclamó (en cada sueño se
-ven distinto: estrellas de gis, luciérnagas de papel doblado, luces de acuarela que
-solo aparecen donde ya hay color, crayolas que le devuelven el color a la pesadilla).
+Cada sueño tiene **tres actos**, una sorpresa en el segundo y un final que rompe su
+propia regla; **cinco tiquetes viejos** (recuerdos de su dueño que llenan la libreta),
+un **secreto** y una **variante Madrugada** más difícil. El final depende de lo que
+elijas ante Abel, de cuántos tiquetes juntaste y de cuántos secretos encontraste: hay
+cuatro (*Vía muerta*, *Cada quien a lo suyo*, *Andén lleno* y *Trasnocho*).
 
 ## Jugar
 
-Funciona en el navegador de **PC y celular** (en horizontal).
+En el navegador, en PC y en celular (en horizontal). Todo se juega con **un dedo**:
 
-| | PC | Celular |
-|---|---|---|
-| Moverse | flechas / WASD | botones ◀ ▶ o joystick |
-| Saltar (examen) | ↑ / espacio (mantener = más alto) | tocar (mantener = más alto) |
-| Barrerse / caer en picada | ↓ | deslizar hacia abajo |
-| Caída | flechas en dos ejes | arrastrar el dedo |
-| Interactuar | E / espacio / Enter | botón ✦ |
-| Sentarse (pesadilla) | mantener ↓ | mantener ▼ |
-| Ritmo | espacio o clic | tocar la pantalla |
+- **Celular**: tocar, mantener y arrastrar según el sueño; el juego lo indica al
+  empezar cada uno.
+- **PC**: el ratón hace lo mismo que el dedo. Además: flechas o A/D para caminar en el
+  tren, espacio o Enter para interactuar y saltar el diálogo, Esc o P para pausar,
+  1/2/3 para las agujas de la maqueta, espacio para frenar o remar.
 
 ## Desarrollo
 
 ```bash
 npm install
-npm run dev        # servidor local en http://localhost:5173
-npm run build      # build de producción en dist/
-npm run lint       # ESLint + Prettier
-npm test           # tests unitarios (Vitest)
-npm run test:smoke # smoke test con Playwright (requiere npm run dev activo)
-npm run check      # lint + tests + build, todo junto
+npm run dev          # http://localhost:5173
+npm run check        # lint + tests + build
+npm test             # tests unitarios (Vitest)
+npm run test:smoke   # Playwright: todas las escenas (WebGL y Canvas), la elección y los 4 finales
 ```
 
-### Depuración por URL
+### Parámetros de depuración (URL)
 
-- `?scene=DreamFall` abre una escena directamente (`Gallery` muestra todo el pixel art
-  y, en su segunda página, cómo lo re-interpreta cada sueño).
-- `&skip` salta tarjeta de título y diálogos de entrada.
-- `&at=N` arranca más adelante: distancia en el examen, cajas abiertas en la caída,
-  recuerdos en el patio, posición en la pesadilla, pasos en la canción.
-- `&god` (examen) el borrador no alcanza; `&auto` (canción) toca solo.
+`?scene=DreamJairo&skip&act=2&madrugada&auto`
+
+- `scene`: escena de arranque · `skip`: sin tarjeta ni diálogo de entrada · `act`: acto inicial
+- `madrugada`: variante difícil · `auto`: el sueño se juega solo (lo usan las pruebas)
+- `all`, `abeldone`, `choice=bajar|solo|quedarse`, `tickets=N`, `secrets=N`: fijan el estado de
+  la partida para probar el tren, la elección y los finales · `canvas`: fuerza el renderer Canvas
 
 ### Cómo está hecho
 
-- **Phaser 3 + TypeScript + Vite**, sin backend y **sin archivos de imagen ni de
-  audio**: todo el arte y todo el sonido se generan en el navegador.
-- **Estilizador** (`src/gfx/stylize.ts`): los personajes se dibujan una vez como pixel
-  art (mapas de texto en `src/gfx/sprites/`) y cada sueño los re-interpreta a mayor
-  resolución como gis, papel recortado (con borde blanco y sombra), acuarela
-  (pigmento acumulado en el borde, trazo de lápiz) o crayola (veta de cera).
-- **Pinceles procedurales** (`src/gfx/brush.ts`) con semilla (`src/gfx/noise.ts`):
-  trazo de gis grano a grano, lápiz repasado, lavados de acuarela por capas de
-  polígonos deformados, papel con sombra y fibras, crayola con huecos de cera,
-  garabatos. Cada escenario se pinta al entrar al sueño y sale idéntico siempre.
-- **Post-procesado por mundo** (`src/gfx/postfx/`): un solo shader configurable por
-  uniformes —textura de papel/pizarrón, *line boil* (las líneas tiemblan como animación
-  a mano), suavizado de pigmento, ondulación, grano, viñeta— con transiciones
-  interpoladas. Si no hay WebGL se omite y el juego funciona igual en Canvas.
-- **Audio** (`src/systems/audio/`): sintetizador con instrumentos por mundo (marimba,
-  caja de música, guitarra, piano de juguete desafinado, tarareo) y percusiones (escoba,
-  caja de cartón, gota, golpe en el techo). La música se escribe en una notación de
-  pasos compacta, tiene **capas** que crecen con el juego y se agenda sobre el reloj del
-  `AudioContext`; el ritmo juzga cada toque con ese mismo reloj.
-- **Contenido como datos** (`src/data/`): recorrido del examen, cielos y cajas de la
-  caída, macetas y recuerdos del patio, escondites de la pesadilla.
-- **Textos**: todos en `src/i18n/es.ts`, listos para traducir.
-- **Tipografías** auto-alojadas (OFL, ver `public/fonts/LICENSE.md`): Silkscreen y
-  Pixelify Sans para el mundo «real», Cabin Sketch (gis), Patrick Hand (letra a mano) y
-  Gochi Hand (letra de niño).
-- **Progreso** en `localStorage`, con migración de partidas guardadas viejas.
-- **Tests**: validación de todos los mapas de pixel art, de la notación musical, de la
-  coherencia de los datos de cada nivel, del guardado y del diccionario.
+- **Phaser 3 + TypeScript + Vite**, sin backend; guardado en `localStorage`.
+- **Todo el arte por código**: personajes como figuras de primitivas que cada técnica dibuja
+  a su manera (`src/gfx/figure.ts`), texturas generadas en lienzos fuera de pantalla.
+- **El sueño en 3D** usa three.js, cargado aparte solo al entrar a la maqueta, en un lienzo
+  debajo del de Phaser; si no hay WebGL, la maqueta se ve en 2D desde arriba.
+- **Música y efectos por código**: secuenciador de Web Audio con instrumentos colombianos
+  sintetizados (tiple, marimba de chonta, gaita, acordeón, guacharaca, tambora, salsa).
+- **Textos** en español en `src/i18n/es/`, separados del código y verificados por tests
+  (máximo dos líneas por globo).
+- **Contenido verificado**: los tests resuelven cada maleta de Samu, simulan la canica en cada
+  plano de Marisol y recorren el grafo de vías de la maqueta.
+
+### Documentos
+
+- `docs/biblia.md`: historia, mundo, personajes, voces, actos y finales.
+- `docs/suenos/`: una ficha de una página por sueño.
+- `docs/decisiones.md`: cada decisión creativa y técnica con su porqué.
+- `docs/informe.md`: qué se hizo, qué quedó flojo e ideas para una versión comercial en Godot.
 
 ### Publicación
 
-El workflow `.github/workflows/deploy.yml` compila el juego y lo publica en
-**GitHub Pages** en cada push.
+`.github/workflows/deploy.yml` compila y publica en **GitHub Pages** en cada push a esta rama
+(Settings → Pages → Source: **GitHub Actions**). La versión anterior, *Duermevela*, queda en
+`/duermevela/`.
 
-> **Importante:** en *Settings → Pages → Build and deployment → Source* hay que elegir
-> **"GitHub Actions"**, NO "Deploy from a branch". Con "Deploy from a branch" GitHub
-> sirve el código fuente sin compilar (el `index.html` apunta a `/src/main.ts`, que solo
-> existe en desarrollo) y la página se ve en blanco/azul oscuro sin cargar el juego.
-
-## Ideas para futuros sueños
-
-Quedan treinta y seis puertas en el edificio:
-
-- 🎭 **El Teatro de los Nervios** — ritmo/QTE en teatro de sombras: actuar en una obra sin conocer el guion.
-- ✏️ **La Ciudad del Escritorio** — plataformas en fotografía de juguetes: diminuta entre lápices y tazas gigantes.
-- 📚 **La Biblioteca Infinita** — laberinto roguelike en grabado: palabras que cobran vida.
-- 🪞 **El Espejo** — puzzle en vitral: controlar dos Iris espejadas a la vez.
-- 🌊 **El Océano de Almohadas** — nado suave en fieltro y tela bordada.
+Tipografías libres (SIL OFL) instaladas desde npm (`@fontsource`).
